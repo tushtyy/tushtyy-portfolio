@@ -199,7 +199,7 @@ function App() {
               <p>
                 one bug (and breakthrough) at a time.
               </p>
-              <div className="signature">Regards, Tushty ♡</div>
+              
             </div>
 
             <div className="about-cards">
